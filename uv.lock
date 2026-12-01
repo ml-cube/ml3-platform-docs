@@ -1943,7 +1943,7 @@ dev = [
 
 [[package]]
 name = "ml3-platform-sdk"
-version = "1.0.0"
+version = "1.0.1a1"
 source = { directory = "../ml3-platform-sdk" }
 dependencies = [
     { name = "pydantic" },

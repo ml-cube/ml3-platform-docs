@@ -259,8 +259,9 @@ Novelty Detection is an unsupervised technique that builds a representation of n
 
 When a novelty is detected, the system generates visual explanations to pinpoint the source of the deviation. The form of the explanation depends on the data type:
 
-- __Images__ : spatial heatmap highlighting the anomalous region.
-- __Text and tabular modalities__: are currently under development and will be integrated in a future release.
+- __Images__: spatial heatmap highlighting the anomalous region.
+- __Text__: each sentence is scored and highlighted by its novelty, and shown next to the most similar sentences from the reference data.
+- __Tabular__: each feature is scored by how unlikely its value is with respect to the reference data, pointing to the columns that drive the novelty.
 
 These explanations help users understand what drove the novelty score, and simplify both debugging and monitoring workflows.
 
@@ -268,6 +269,19 @@ These explanations help users understand what drove the novelty score, and simpl
   ![Novelty Detection heatmap](../../imgs/monitoring/novelty_heatmap_packages.png)
   <figcaption>Novelty heatmap for a package image containing an artificial light flash. Since the reference data included only normally lit packages, the flash is correctly identified as anomalous — highlighted in white/red</figcaption>
 </figure>
+
+<figure markdown style="width: 100%">
+  ![Novelty Detection text explanation](../../imgs/monitoring/novelty_text_explanation.png)
+  <figcaption>Text novelty explanation: sentences are highlighted according to their novelty score, and the most similar reference sentences are shown for comparison</figcaption>
+</figure>
+
+
+<figure markdown style="width: 100%">
+  ![Novelty Detection tabular explanation](../../imgs/monitoring/novelty_tabular_explanation.png)
+  <figcaption>Tabular novelty explanation: per-feature novelty scores for a flagged sample, highlighting the columns that deviate most from the reference data</figcaption>
+</figure>
+
+
 
 #### Monitoring novelties
 
