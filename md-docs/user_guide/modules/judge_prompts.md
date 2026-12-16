@@ -67,4 +67,6 @@ Try a clear success, a clear failure and a borderline case. Write down the expec
 !!! warning "What changes after monitoring setup"
     Once you save the monitoring configuration, you **cannot delete a custom metric or change its scoring scale**. This includes the minimum, maximum and **Higher is better** setting.
 
-    You can only revise the prompt. Each revision creates a new version that takes effect after the next successful **Set Reference** operation. Until then, the current prompt stays active.
+    Editing only the description updates the latest version in place. Changing the prompt creates a new version, which also includes any description changes you make at the same time. The new prompt takes effect after the next successful **Set Reference** operation. Until then, the current prompt stays active.
+
+    Expand the metric and use the version dropdown beside **Evaluation prompt** to review previous prompts. The dropdown marks the version used for extraction as **In use**. Selecting a version only changes the preview.
