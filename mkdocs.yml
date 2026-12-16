@@ -153,6 +153,7 @@ nav:
           - user_guide/modules/exports.md
           - user_guide/modules/topic_modeling.md
           - user_guide/modules/rag_evaluation.md
+          - user_guide/modules/judge_prompts.md
           - user_guide/modules/multi_turn.md
           - user_guide/modules/llm_security.md
           - user_guide/modules/business.md

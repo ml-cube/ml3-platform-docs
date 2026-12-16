@@ -27,6 +27,8 @@ The ML cube Platform RAG evaluation module is available for [RAG Tasks](../task.
 
 For conversational RAG systems, where several samples belong to the same chat, see [Multi-Turn Analysis](multi_turn.md).
 
+To define a custom metric in Task Settings, see [Writing LLM judge prompts](judge_prompts.md).
+
 !!! info
     It is possible to compute a RAG evaluation report both from [Web App] and [SDK]. The computed report can be viewed in the Web App and exported as an Excel file from the SDK.
 
