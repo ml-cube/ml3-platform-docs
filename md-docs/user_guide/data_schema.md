@@ -84,11 +84,11 @@ For instance, image binary classification tasks requires only one input column o
 
 Here the list of constraints about quantities for each Role:
 
-{% include "tables/data_schema_validation_quantities.md" %}
+--8<-- "tables/data_schema_validation_quantities.md"
 
 Here the list of constraints about Data Types for each Role:
 
-{% include "tables/data_schema_validation_dtypes.md" %}
+--8<-- "tables/data_schema_validation_dtypes.md"
 
 ## Data schema templates
 

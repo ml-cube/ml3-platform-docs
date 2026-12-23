@@ -13,8 +13,10 @@ Each User has associated a *company role* and one or more *project roles*.
 The following tables shows the User roles:
 
 ## Company Permissions
+
 {{ read_csv('../tables/rbac_company.csv') }}
 
 ## Project Permissions
+
 {{ read_csv('../tables/rbac_project.csv') }}
 

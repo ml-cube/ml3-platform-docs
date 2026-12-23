@@ -1,0 +1,180 @@
+[project]
+site_url = "https://ml-cube.github.io/ml3-platform-docs/"
+site_name = "ML cube Platform Documentation"
+site_description = "Officila documentation of ML cube Platform"
+docs_dir = "md-docs"
+site_dir = "docs"
+
+nav = [
+  { "Home" = [
+    "index.md",
+    "user_guide/company.md",
+    "user_guide/project.md",
+    "user_guide/task.md",
+    "user_guide/model.md",
+    "user_guide/data_schema.md",
+    "user_guide/segment.md",
+    "user_guide/data.md",
+    "user_guide/llm_usage.md",
+    "user_guide/rbac.md",
+    { "Modules" = [
+      "user_guide/modules/index.md",
+      { "Monitoring" = [
+        "user_guide/monitoring/index.md",
+        "user_guide/monitoring/detection_event.md",
+        "user_guide/monitoring/detection_event_rules.md",
+        "user_guide/monitoring/drift_explainability.md",
+      ] },
+      "user_guide/modules/dynamic_clustering.md",
+      "user_guide/modules/retraining.md",
+      { "Data Explorer" = [
+        "user_guide/data_explorer/index.md",
+        "user_guide/data_explorer/explore_data.md",
+        "user_guide/data_explorer/dashboards.md",
+      ] },
+      "user_guide/modules/exports.md",
+      "user_guide/modules/topic_modeling.md",
+      "user_guide/modules/rag_evaluation.md",
+      "user_guide/modules/multi_turn.md",
+      "user_guide/modules/llm_security.md",
+      "user_guide/modules/business.md",
+      "user_guide/modules/labeling.md",
+    ] },
+    { "Integrations" = [
+      "user_guide/integrations/index.md",
+      "user_guide/integrations/data_sources.md",
+      "user_guide/integrations/retrain_trigger.md",
+    ] },
+  ] },
+  { "API" = [
+    "api/index.md",
+    { "Examples" = "api/examples.md" },
+    { "Python SDK" = [
+      "api/python/index.md",
+      { "Client" = "api/python/client.md" },
+      { "Models" = "api/python/models.md" },
+      { "Exceptions" = "api/python/exceptions.md" },
+      { "Enums" = "api/python/enums.md" },
+    ] },
+  ] },
+  { "Examples" = "api/examples.md" },
+  { "Web App" = "https://app.platform.mlcube.com/" },
+  { "Siemens Industrial Edge" = "edge/siemens_industrial_edge.md" },
+  { "Support" = "https://support.platform.mlcube.com/en/customer/login" },
+]
+
+extra_css = ["stylesheets/extra.css"]
+# extra_javascript = ["javascripts/extra.js"]
+extra_javascript = [
+  "javascripts/mathjax.js",
+  "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
+]
+
+[project.theme]
+# variant = "classic"
+# custom_dir = "overrides"
+# favicon = "images/favicon.png"
+language = "en"
+features = [
+  "announce.dismiss",
+  # "content.action.edit",
+  # "content.action.view",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  # "header.autohide",
+  "navigation.expand",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  # "navigation.instant.progress",
+  "navigation.path",
+  # "navigation.prune",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  # "toc.follow",
+  # "toc.integrate",
+]
+
+logo = "assets/logo.svg"
+
+# [project.theme.icon]
+# logo = "lucide/smile"
+
+# [project.theme.font]
+# text = "Inter"
+# code = "Jetbrains Mono"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+# [[project.extra.social]]
+# icon = "fontawesome/brands/github"
+# link = "https://github.com/user/repo"
+
+# [[project.extra.social]]
+# icon = "fontawesome/brands/mastodon"
+# link = "https://fosstodon.org/@user"
+
+[project.plugins.table-reader]
+data_path = "md-docs/user_guide"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.snippets.base_path = "md-docs"
+pymdownx.snippets.check_paths = true
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}
